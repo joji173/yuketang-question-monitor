@@ -17,6 +17,12 @@
 - 上课时不方便一直盯着页面，但希望手机收到关键提醒。
 - 需要在课程结束时收到一个明确的下课通知。
 
+## 快速安装
+
+直接通过 Greasy Fork 一键安装此脚本：
+
+[![安装脚本](https://img.shields.io/badge/GreasyFork-一键安装-13b72c.svg)](https://greasyfork.org/zh-CN/scripts/577603)
+
 ## 使用方法
 
 1. 安装浏览器扩展 Tampermonkey。
@@ -27,7 +33,8 @@
 const barkKey = '请在这里填入你的 Bark Key';
 ```
 
-4. 进入匹配的雨课堂直播课堂页面：
+4. 通过雨课堂网页端进入匹配的雨课堂直播课堂页面。
+网页示例如下:
 
 ```text
 https://changjiang.yuketang.cn/lesson/fullscreen/*
